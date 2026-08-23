@@ -2,7 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+*.csv
+kaggle.json
+access_token
+.ipynb_checkpoints/
 # C extensions
 *.so
 
