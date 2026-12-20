@@ -1,4 +1,17 @@
+<div align="center">
+
 # Credit Card Fraud Detection: Model Comparison
+
+### A project exploring practical engineering and software solutions.
+
+> Comparing supervised classification and unsupervised anomaly detection under severe class imbalance.
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/) [![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23)](https://xgboost.readthedocs.io/)
+
+[Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) • [Notebook](anomalyfraud.ipynb) • [Models](#models-compared) • [Methodology](#methodology)
+
+</div>
+dit Card Fraud Detection: Model Comparison
 
 > Comparing supervised classification and unsupervised anomaly detection under severe class imbalance.
 
